@@ -1,0 +1,5 @@
+{
+  "name": "FastAPI Notes SaaS Setup",
+  "description": "A scalable Python FastAPI backend setup for a Notes SaaS application with SQLAlchemy and PostgreSQL.",
+  "requestFramePermissions": []
+}
